@@ -16,7 +16,7 @@ Information We Collect
 
 Pocketful does not require you to create an account, and we do not collect your name, contact information, or creative content through the App.
 
-To understand feature usage, identify technical issues, and improve the App, when usage analytics is enabled, the App automatically sends limited usage statistics to services we manage on Alibaba Cloud.
+To understand feature usage, identify technical issues, and improve the App, when usage analytics is enabled, the App automatically sends limited usage statistics to services we manage on Alibaba Cloud. When you first launch the App, tapping “Agree and continue” (同意并继续) means you agree to turn on usage analytics. You can turn off “Send usage statistics” (发送使用统计) in the App’s Settings at any time; after that, the App stops sending usage statistics and deletes any records that have not yet been sent.
 
 This data may include:
 
